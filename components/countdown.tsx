@@ -15,7 +15,7 @@ export function Countdown() {
 
   useEffect(() => {
     setMounted(true)
-    const targetDate = new Date("2026-04-18T20:00:00").getTime()
+    const targetDate = new Date("2026-03-28T21:00:00").getTime()
 
     const calculateTimeLeft = () => {
       const now = new Date().getTime()

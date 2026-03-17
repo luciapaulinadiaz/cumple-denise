@@ -9,13 +9,6 @@ export default function CumpleanosPage() {
     <main className="min-h-screen bg-background">
       {/* Hero Section */}
       <section className="relative min-h-screen flex flex-col items-center justify-center px-6 py-12 overflow-hidden">
-        {/* Subtle decorative element */}
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 opacity-[0.03] pointer-events-none select-none">
-          <span className="font-serif text-[40vw] font-bold text-primary">
-            25
-          </span>
-        </div>
-
         {/* Content */}
         <div className="relative z-10 text-center max-w-md mx-auto">
           {/* Pre-title */}
@@ -70,7 +63,7 @@ export default function CumpleanosPage() {
             <Button
               asChild
               size="lg"
-              className="bg-primary hover:bg-primary/90 text-primary-foreground rounded-full px-8 shadow-sm mb-8"
+              className="bg-primary hover:bg-primary/90 text-primary-foreground rounded-full px-8 shadow-sm mb-4"
             >
               <a
                 href=" https://maps.app.goo.gl/FyneTyPEVgFkxbZh9"
