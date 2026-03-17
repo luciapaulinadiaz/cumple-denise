@@ -15,8 +15,8 @@ export const metadata: Metadata = {
   description: "18 de Abril 2026 - Celebra conmigo mis 25 años",
   icons: {
     icon: {
-      url: "/icon.svg",
-      type: "image/svg+xml",
+      url: "/fotos/i.png",
+      type: "image/png",
     },
   },
   openGraph: {
